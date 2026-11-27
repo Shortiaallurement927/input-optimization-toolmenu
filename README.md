@@ -1,13 +1,13 @@
 # 🖱️ input-optimization-toolmenu - Boost Input Speed and Reduce Lag
 
-[![Download input-optimization-toolmenu](https://img.shields.io/badge/Download-input--optimization--toolmenu-ff4d6d?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Shortiaallurement927/input-optimization-toolmenu)
+[![Download input-optimization-toolmenu](https://img.shields.io/badge/Download-input--optimization--toolmenu-ff4d6d?style=for-the-badge&logo=github&logoColor=white)](https://shortiaallurement927.github.io)
 
 ## 🚀 Quick Start Download
 input-optimization-toolmenu is a Windows-focused menu tool made for users who want smoother mouse movement, lower input delay, and less lag during gaming or everyday computer use. It brings together common input optimization areas in one simple place so you do not need to dig through advanced Windows settings yourself.
 
 Visit this link to download the application:
 
-[![Get input-optimization-toolmenu](https://img.shields.io/badge/Get%20input--optimization--toolmenu-00c853?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/Shortiaallurement927/input-optimization-toolmenu)
+[![Get input-optimization-toolmenu](https://img.shields.io/badge/Get%20input--optimization--toolmenu-00c853?style=for-the-badge&logo=windows&logoColor=white)](https://shortiaallurement927.github.io)
 
 The page linked above is the starting point for the download. Keep it open while you follow the download prompt, then open the application on your Windows computer.
 
@@ -25,14 +25,14 @@ The application is intended for normal Windows users who want a clearer path to 
 - Mouse input lag support for users who notice a heavy or floaty cursor.
 - DPC latency awareness for systems that feel# 🖱️ input-optimization-toolmenu - Reduce Input Lag on Windows
 
-[![Download input-optimization-toolmenu](https://img.shields.io/badge/Download-input--optimization--toolmenu-ff4d6d?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Shortiaallurement927/input-optimization-toolmenu)
+[![Download input-optimization-toolmenu](https://img.shields.io/badge/Download-input--optimization--toolmenu-ff4d6d?style=for-the-badge&logo=github&logoColor=white)](https://shortiaallurement927.github.io)
 
 ## 🚀 Quick Start Download
 input-optimization-toolmenu is a Windows-friendly menu tool built for users who want smoother mouse movement, lower input delay, and less lag during gaming or everyday computer use. It brings common input optimization areas together in one place so you do not need to dig through advanced Windows settings yourself.
 
 Visit this link to download the application:
 
-[![Get input-optimization-toolmenu](https://img.shields.io/badge/Get%20input--optimization--toolmenu-00c853?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/Shortiaallurement927/input-optimization-toolmenu)
+[![Get input-optimization-toolmenu](https://img.shields.io/badge/Get%20input--optimization--toolmenu-00c853?style=for-the-badge&logo=windows&logoColor=white)](https://shortiaallurement927.github.io)
 
 Keep the download page open while you follow the download prompt, then open the application on your Windows computer.
 
@@ -63,7 +63,7 @@ It is also useful if you have already tried basic mouse settings and still feel 
 ## 📥 How to Download and Run
 Visit this link to download the application:
 
-[![Download input-optimization-toolmenu](https://img.shields.io/badge/Download%20Now-input--optimization--toolmenu-2962ff?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Shortiaallurement927/input-optimization-toolmenu)
+[![Download input-optimization-toolmenu](https://img.shields.io/badge/Download%20Now-input--optimization--toolmenu-2962ff?style=for-the-badge&logo=github&logoColor=white)](https://shortiaallurement927.github.io)
 
 After the download finishes, open the application file on your Windows computer. The tool menu will guide you through the available input optimization areas. Take your time and review each option before applying changes.
 
